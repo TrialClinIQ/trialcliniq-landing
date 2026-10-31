@@ -285,7 +285,7 @@ export default function InvestorsPage() {
                     </svg>
                   ),
                   title: "Regulatory Compliance",
-                  description: "HIPAA-compliant platform ensuring patient data security",
+                  description: "Secure platform built to protect patient data privacy",
                 },
                 {
                   icon: (

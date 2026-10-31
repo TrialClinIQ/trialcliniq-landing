@@ -125,7 +125,7 @@ export default function AboutPage() {
         </svg>
       ),
       title: "Trust ",
-      description: "Building trust through HIPAA-compliant security, ethical practices, and transparent operations.",
+      description: "Building trust through secure, privacy-focused practices and transparent operations.",
       gradient: "bg-gradient-to-b from-orange-100 via-orange-200 to-orange-300",
       textColor: "text-navy",
       image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop&q=60",

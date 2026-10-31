@@ -60,7 +60,7 @@ export default function TermsPage() {
                     <li><strong>Trial Management:</strong> Tools for managing clinical trial protocols, recruitment, and data collection</li>
                     <li><strong>Analytics and Reporting:</strong> Real-time analytics, progress tracking, and regulatory reporting</li>
                     <li><strong>Data Management:</strong> Secure storage and management of clinical research data</li>
-                    <li><strong>Regulatory Compliance:</strong> Tools to ensure compliance with FDA, HIPAA, and other regulations</li>
+                    <li><strong>Regulatory Compliance:</strong> Tools to ensure compliance with FDA and other applicable regulations</li>
                     <li><strong>Communication Tools:</strong> Secure messaging and collaboration features for research teams</li>
                   </ul>
                 </Section>
