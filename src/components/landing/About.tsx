@@ -17,11 +17,11 @@ export function About() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground leading-tight">
-              Smarter referrals
+              Building the
               <br />
-              start with better
+              clinical trial
               <br />
-              data infrastructure
+              infrastructure to
             </h2>
           </motion.div>
 
@@ -34,23 +34,23 @@ export function About() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <div className="space-y-2">
-              <h3 className="text-xl font-bold tracking-wider text-foreground">INGEST</h3>
-              <p className="text-base text-foreground/70">health data through TEFCA/QHIN and direct EHR integration</p>
+              <h3 className="text-xl font-bold tracking-wider text-foreground">CONNECT</h3>
+              <p className="text-base text-foreground/70">sponsors with health systems and community clinics at scale</p>
             </div>
 
             <div className="space-y-2">
-              <h3 className="text-xl font-bold tracking-wider text-foreground">FLAG</h3>
-              <p className="text-base text-foreground/70">patients who may benefit from a specialist referral — often before diagnosis</p>
+              <h3 className="text-xl font-bold tracking-wider text-foreground">MATCH</h3>
+              <p className="text-base text-foreground/70">patients to clinical trials using AI and real-world health records</p>
             </div>
 
             <div className="space-y-2">
-              <h3 className="text-xl font-bold tracking-wider text-foreground">ALERT</h3>
-              <p className="text-base text-foreground/70">providers and referral coordinators through a unified dashboard</p>
+              <h3 className="text-xl font-bold tracking-wider text-foreground">ACCELERATE</h3>
+              <p className="text-base text-foreground/70">enrollment timelines with pre-screened, consent-ready candidates</p>
             </div>
 
             <div className="space-y-2">
-              <h3 className="text-xl font-bold tracking-wider text-foreground">IMPROVE</h3>
-              <p className="text-base text-foreground/70">referral timelines for FQHCs, rural hospitals, and community clinics</p>
+              <h3 className="text-xl font-bold tracking-wider text-foreground">EXPAND</h3>
+              <p className="text-base text-foreground/70">access to trials for patients at FQHCs, rural hospitals, and community clinics</p>
             </div>
           </motion.div>
         </div>

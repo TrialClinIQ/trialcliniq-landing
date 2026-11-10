@@ -20,8 +20,8 @@ const features = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
       </svg>
     ),
-    title: "Early Patient Flagging",
-    description: "AI identifies patients who may benefit from a specialist referral — flagging risk patterns in health records before conditions progress or go undiagnosed.",
+    title: "AI-Powered Trial Matching",
+    description: "Machine learning analyzes real-world health records to identify and pre-screen patients who match clinical trial criteria — reducing screen failures and accelerating enrollment.",
   },
   {
     icon: (
@@ -29,8 +29,8 @@ const features = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
       </svg>
     ),
-    title: "Improved Referral Timelines",
-    description: "Streamline the entire referral workflow — from identification to coordination — reducing delays and ensuring patients reach the right specialist faster.",
+    title: "Accelerated Enrollment Timelines",
+    description: "Streamline the entire recruitment workflow — from patient identification to consent — dramatically reducing the time it takes to enroll qualified candidates.",
   },
   {
     icon: (
@@ -38,8 +38,8 @@ const features = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
       </svg>
     ),
-    title: "Provider & Coordinator Alerts",
-    description: "Automatically notify the right people — attending providers and referral coordinators — through a unified dashboard when a patient needs action.",
+    title: "Real-Time Enrollment Dashboard",
+    description: "Sponsors and sites get real-time visibility into their recruitment pipeline, site performance, and enrollment metrics across the partner network.",
   },
   {
     icon: (
@@ -56,8 +56,8 @@ const features = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
       </svg>
     ),
-    title: "Clinical Trial Matching",
-    description: "Beyond referrals, TrialClinIQ matches eligible patients to clinical trials — giving your patients access to cutting-edge treatments and your organization additional research revenue.",
+    title: "Specialist Referral Recommendations",
+    description: "Beyond trial matching, TrialClinIQ flags patients who may benefit from a specialist referral — giving providers and coordinators an additional layer of patient care support.",
   },
 ];
 
@@ -80,7 +80,7 @@ export function Solutions() {
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
             <div>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-                Better Referrals,<br />Better Outcomes
+                Greater Efficiency,<br />Greater Impact
               </h2>
             </div>
             <Button

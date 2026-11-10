@@ -24,12 +24,12 @@ const audiences = [
   {
     id: "providers",
     label: "For Providers/CHCs",
-    title: "Streamline Referrals Across Your Panel",
-    description: "Built for FQHCs, rural hospitals, and community clinics — TrialClinIQ helps your team catch patients who need specialist care before it's too late.",
+    title: "Bring Clinical Trials to Your Patients",
+    description: "Partner with TrialClinIQ to offer your patients access to innovative treatments through clinical trials — right where they already receive care.",
     bullets: [
-      "Automatically flag patients who may benefit from a referral to a specialist",
-      "Alert providers and referral coordinators through a unified dashboard",
-      "Improve referral timelines and reduce patients falling through the cracks",
+      "Offer patients access to cutting-edge treatments through clinical trial participation",
+      "Generate additional revenue through research partnerships",
+      "Strengthen community trust by participating in important medical research",
     ],
     icon: (
       <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -40,12 +40,12 @@ const audiences = [
   {
     id: "sponsors",
     label: "For Sponsors/CROs",
-    title: "Reach Patients Where They Receive Care",
-    description: "Access pre-identified patient populations through our network of FQHCs, rural hospitals, and community clinics.",
+    title: "Accelerate Enrollment with AI Matching",
+    description: "Connect with community health centers and leverage interoperable health data to meet your enrollment goals faster.",
     bullets: [
-      "Tap into TEFCA/QHIN-connected health data for broader patient reach",
-      "Reduce recruitment timelines with AI-matched, pre-screened candidates",
-      "Partner with community health organizations already trusted by your target populations",
+      "Access diverse patient populations through trusted community health center partnerships",
+      "Reduce recruitment timelines with AI-powered matching and interoperable EHR data",
+      "Streamline enrollment with pre-screened, consent-ready candidates",
     ],
     icon: (
       <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">

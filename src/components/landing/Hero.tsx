@@ -6,11 +6,11 @@ import { Button } from "@/components/ui/Button";
 import { motion } from "framer-motion";
 
 const features = [
+  "AI-powered clinical trial matching based on your health profile",
+  "Access to breakthrough treatments before they're widely available",
   "Comprehensive health data in one place",
   "AI-powered health summaries and insights",
   "Health trends and analytics over time",
-  "Your complete health timeline",
-  "Clinical trial opportunities matched to you",
   "Specialist referral recommendations",
 ];
 
@@ -68,7 +68,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
-              YOUR HEALTH, POWERED BY AI
+              AI-POWERED CLINICAL TRIAL MATCHING
             </motion.p>
 
             <motion.h1
@@ -77,7 +77,7 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Access Your Comprehensive Health Data with AI Summaries and Insights
+              Get Matched to Clinical Trials Using Your Real-World Health Data
             </motion.h1>
 
             <motion.ul

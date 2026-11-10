@@ -7,29 +7,29 @@ import Image from "next/image";
 
 const steps = [
   {
-    title: "Connect your EHR data",
+    title: "Integrate health systems",
     content:
-      "We integrate with your EHR system and ingest health data through TEFCA/QHIN networks, creating a real-time, longitudinal view of your patient population.",
+      "We connect directly with health system EHRs and community health centers through TEFCA/QHIN, aggregating real-world health records into our secure data infrastructure.",
   },
   {
-    title: "AI flags at-risk patients",
+    title: "Define trial protocols",
     content:
-      "Our AI continuously analyzes health records to identify patients who may benefit from a specialist referral — often detecting risk patterns before a formal diagnosis.",
+      "Sponsors upload their trial protocols and eligibility criteria. Our platform normalizes requirements for AI-powered matching.",
   },
   {
-    title: "Alerts reach the right people",
+    title: "AI identifies candidates",
     content:
-      "Providers and referral coordinators are automatically notified through a unified dashboard when a patient needs action, eliminating manual review bottlenecks.",
+      "Machine learning algorithms analyze aggregated health records to identify and pre-screen patients who match trial criteria.",
   },
   {
-    title: "Referrals are streamlined",
+    title: "Deliver qualified candidates",
     content:
-      "The platform guides the referral from flagging through coordination, improving timelines and reducing the risk of patients falling through the cracks.",
+      "Pre-screened, consent-ready candidates are surfaced to sponsors with relevant clinical data, dramatically reducing screening failures.",
   },
   {
-    title: "Clinical trials as a bonus",
+    title: "Track enrollment metrics",
     content:
-      "Eligible patients are also matched to relevant clinical trials, giving your organization an additional care pathway and potential research revenue.",
+      "Real-time dashboards provide visibility into recruitment pipeline, site performance, and enrollment progress across the network.",
   },
 ];
 
@@ -118,7 +118,7 @@ export function HowItWorks() {
               works
             </h2>
             <p className="text-text-muted text-lg mb-10 max-w-md">
-              Our platform connects to your health data, flags patients who need referrals, and gets the right people notified — faster. Here&apos;s how it works:
+              Our data infrastructure connects sponsors with health systems to accelerate trial recruitment. Here&apos;s how it works:
             </p>
 
             {/* Divider */}
