@@ -1,41 +1,104 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { createPortal } from "react-dom";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/Button";
 
 export function CookieBanner() {
   const [isVisible, setIsVisible] = useState(false);
+  const pathname = usePathname();
+  const [host, setHost] = useState<HTMLElement | null>(null);
+  // The banner links to the Privacy Policy, so that page (and the Terms) must
+  // stay readable before a choice is made. Everywhere else the page is blocked.
+  const blocking = !["/privacy", "/terms"].includes(pathname ?? "");
 
   useEffect(() => {
     // Check if user has already accepted cookies
-    const hasAccepted = localStorage.getItem("cookiesAccepted");
+    let hasAccepted: string | null = null;
+    try {
+      hasAccepted = localStorage.getItem("cookiesAccepted");
+    } catch {}
+    const el = document.createElement("div");
+    el.id = "cookie-consent-root";
+    document.body.appendChild(el);
+    setHost(el);
     if (!hasAccepted) {
       setIsVisible(true);
     }
+    return () => el.remove();
   }, []);
 
+  // While the blocking banner is open: no scrolling, and everything else on the
+  // page (including the chat widget) can't be clicked or reached with Tab.
+  useEffect(() => {
+    if (!isVisible || !blocking || !host) return;
+    const blocked = new Set<Element>();
+    const block = (el: Element) => {
+      if (el === host || el.hasAttribute("inert")) return;
+      el.setAttribute("inert", "");
+      blocked.add(el);
+    };
+    Array.from(document.body.children).forEach(block);
+    // The chat widget and reCAPTCHA load a few seconds later; block them too.
+    const observer = new MutationObserver((records) =>
+      records.forEach((r) =>
+        r.addedNodes.forEach((n) => n instanceof Element && block(n))
+      )
+    );
+    observer.observe(document.body, { childList: true });
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      observer.disconnect();
+      blocked.forEach((el) => el.removeAttribute("inert"));
+      document.body.style.overflow = overflow;
+    };
+  }, [isVisible, blocking, host]);
+
   const handleAccept = () => {
-    localStorage.setItem("cookiesAccepted", "true");
+    try {
+      localStorage.setItem("cookiesAccepted", "true");
+    } catch {}
     window.gtag?.("consent", "update", { analytics_storage: "granted" });
     setIsVisible(false);
   };
 
   const handleDecline = () => {
-    localStorage.setItem("cookiesAccepted", "false");
+    try {
+      localStorage.setItem("cookiesAccepted", "false");
+    } catch {}
     window.gtag?.("consent", "update", { analytics_storage: "denied" });
     setIsVisible(false);
   };
 
-  return (
+  if (!host) return null;
+
+  return createPortal(
     <AnimatePresence>
+      {isVisible && blocking && (
+        <motion.div
+          key="cookie-backdrop"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.3 }}
+          className="fixed inset-0 z-[2147483646] bg-navy/60 backdrop-blur-sm"
+          aria-hidden="true"
+        />
+      )}
       {isVisible && (
         <motion.div
+          key="cookie-banner"
+          role="dialog"
+          aria-modal={blocking}
+          aria-labelledby="cookie-banner-title"
           initial={{ y: 100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 100, opacity: 0 }}
           transition={{ duration: 0.4, ease: "easeOut" }}
-          className="fixed bottom-0 left-0 right-0 z-50 p-4 md:p-6"
+          className="fixed bottom-0 left-0 right-0 z-[2147483647] p-4 md:p-6"
         >
           <div className="max-w-7xl mx-auto">
             <div className="bg-white rounded-2xl shadow-2xl border border-border p-6 md:p-8">
@@ -61,7 +124,7 @@ export function CookieBanner() {
 
                 {/* Content */}
                 <div className="flex-1">
-                  <h3 className="text-lg font-bold text-navy mb-2">
+                  <h3 id="cookie-banner-title" className="text-lg font-bold text-navy mb-2">
                     We value your privacy
                   </h3>
                   <p className="text-text-muted text-sm leading-relaxed">
@@ -98,6 +161,7 @@ export function CookieBanner() {
           </div>
         </motion.div>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    host
   );
 }
