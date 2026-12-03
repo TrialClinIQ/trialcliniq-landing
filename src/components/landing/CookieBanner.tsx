@@ -17,11 +17,13 @@ export function CookieBanner() {
 
   const handleAccept = () => {
     localStorage.setItem("cookiesAccepted", "true");
+    window.gtag?.("consent", "update", { analytics_storage: "granted" });
     setIsVisible(false);
   };
 
   const handleDecline = () => {
     localStorage.setItem("cookiesAccepted", "false");
+    window.gtag?.("consent", "update", { analytics_storage: "denied" });
     setIsVisible(false);
   };
 

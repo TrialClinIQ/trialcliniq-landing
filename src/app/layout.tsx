@@ -34,15 +34,23 @@ export default function RootLayout({
         {children}
         {/* Google Tag (gtag.js) */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18196948390"
+          src="https://www.googletagmanager.com/gtag/js?id=G-WL3DYR2L6S"
           strategy="afterInteractive"
         />
         <Script id="gtag-init" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            var accepted = null;
+            try { accepted = localStorage.getItem('cookiesAccepted'); } catch (e) {}
+            gtag('consent', 'default', {
+              analytics_storage: accepted === 'true' ? 'granted' : 'denied',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
             gtag('js', new Date());
-            gtag('config', 'AW-18196948390');
+            gtag('config', 'G-WL3DYR2L6S');
           `}
         </Script>
         {/* Google reCAPTCHA Enterprise */}

@@ -57,11 +57,7 @@ export function WaitlistForm() {
 
       setStatus("success");
       if (typeof window !== "undefined" && typeof window.gtag === "function") {
-        window.gtag('event', 'conversion', {
-          send_to: 'AW-18196948390/vPLFCMHt-LccEKbL_eRD',
-          value: 1.0,
-          currency: 'USD',
-        });
+        window.gtag('event', 'generate_lead', { form_location: 'waitlist' });
       }
       setFormData({
         name: "",
