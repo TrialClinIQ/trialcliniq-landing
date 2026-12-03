@@ -48,9 +48,16 @@ export function CookieBanner() {
       )
     );
     observer.observe(document.body, { childList: true });
+    // The Pipedrive chat bubble draws above everything and would cover the
+    // Accept All button, so hide it until a choice is made.
+    const hideChat = document.createElement("style");
+    hideChat.textContent =
+      "html body iframe#LeadboosterContainer{visibility:hidden!important}";
+    document.head.appendChild(hideChat);
     const overflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
+      hideChat.remove();
       observer.disconnect();
       blocked.forEach((el) => el.removeAttribute("inert"));
       document.body.style.overflow = overflow;
